@@ -1,10 +1,10 @@
 
 
-### 1. Software preparation
+### Software preparation
 
 You will have to obtain version `1.00.2001` of *StarVRCompass*, once you have the software installed you can proceed to the next step.
 
-### 2. Firmware upgrade
+### Firmware upgrade
 
 You should add the launch argument `server=staging` to the *StarVRCompass* and then launch the software. Ensure your HMD is plugged in, all four cables (2x DP, 2x USB) and then navigate to the "System Updates" navigation tab.
 
